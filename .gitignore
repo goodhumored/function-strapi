@@ -1,0 +1,9 @@
+.tmp
+.cache
+.env
+dist
+build
+node_modules
+public/uploads
+*.tar.gz
+*.log
